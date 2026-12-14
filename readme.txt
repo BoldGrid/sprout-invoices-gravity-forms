@@ -4,13 +4,15 @@ Donate link: https://sproutinvoices.com/
 Tags: invoice, invoicing, billing, estimates, gravity forms, billings, paypal, online payment
 Requires at least: 4.8
 Tested up to: 7.1
-Stable tag: 1.3.5
+Stable tag: 1.3.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Dynamic invoicing (and estimates/quotes) from Gravity Form submissions.
+No longer receiving updates, security patches, or new development. Support for active customers remains through Friday, February 12, 2027.
 
 == Description ==
+The Gravity Forms + Sprout Invoices add-on will no longer receive updates, security patches, or new development. This notice applies to the Sprout Invoices add-on only. Existing submissions may continue to function, but compatibility with newer versions of WordPress may degrade over time. Support for active customers remains available through Friday, February 12, 2027. On that date, this add-on and related services will be shut down, and product support will end.
+
 
 = Speed up the process of getting paid! =
 
@@ -53,7 +55,15 @@ Trust the <a href="https://wordpress.org/support/plugin/sprout-invoices/reviews/
 2. Settings view
 3. Form submission with redirect to newly created invoice
 
+== Upgrade Notice ==
+
+= 1.3.6 =
+This is the final release. This notice applies to the Sprout Invoices add-on only. It will no longer receive updates, security patches, or new development. Support for active customers remains available through Friday, February 12, 2027. On that date, product support will end.
+
 == Changelog ==
+
+= 1.3.6 =
+* Notice: Added a dismissible admin notice that development and support for this product are ending.
 
 = 1.2.1 =
 
